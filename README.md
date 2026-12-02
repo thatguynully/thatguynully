@@ -13,7 +13,8 @@ Vs. Susie - tony fox (seems to be a reocurring thing huh?)\
 THE WORLD REVOLVING - tony fox (this guy just makes really good music)\
 Invincible - Deaf Kev\
 THE CIRCUS IN THE SKY - rundownsd\
-CITRUS! - lianhua
+CITRUS! - lianhua\
+The Third Sanctuary - tony fox (best alarm ever)\
 
 good games:\
 \
