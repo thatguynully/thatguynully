@@ -3,7 +3,8 @@ silly tech kid\
 i play games\
 i liek stuff thats nerdy and geek\
 [i have a youtube  channel btw](youtube.com/@thatguynully)\
-i use arch btw
+i use arch btw\
+if you ever see someone named pr3d00fc ot similiar that my EVIL nemesis
 
 favorite music:\
 \
