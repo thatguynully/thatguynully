@@ -4,7 +4,7 @@ i play games\
 i liek stuff thats nerdy and geek\
 [i have a youtube  channel btw](youtube.com/@thatguynully)\
 i use arch btw\
-if you ever see someone named pr3d00fc ot similiar that my EVIL nemesis
+if you ever see someone named pr3d00fc ot similiar that my EVIL nemesis\
 I HAVE A TEASPOON AND I AM NOT AFRAID OF USING IT\
 \
 favorite music:\
