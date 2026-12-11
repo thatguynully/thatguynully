@@ -6,7 +6,8 @@ i liek stuff thats nerdy and geek\
 i use arch btw\
 if you ever see someone named pr3d00fc ot similiar that my EVIL nemesis\
 I HAVE A TEASPOON AND I AM NOT AFRAID OF USING IT\
-\
+winner of OBEMEP 2026 gold medal \
+
 favorite music:\
 \
 GUARDIAN - tony fox\
@@ -17,8 +18,8 @@ Invincible - Deaf Kev\
 THE CIRCUS IN THE SKY - rundownsd\
 CITRUS! - lianhua\
 The Third Sanctuary - tony fox (best alarm ever)\
-
-good games:\
+\
+games i like:\
 \
 minecraft\
 OneShot\
