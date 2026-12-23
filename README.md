@@ -7,7 +7,7 @@ i use arch btw\
 if you ever see someone named pr3d00fc ot similiar that my EVIL nemesis\
 I HAVE A TEASPOON AND I AM NOT AFRAID OF USING IT\
 if you ever open a pr/issue on my repos tag me so it gives a notification\
-winner of OBEMEP 2026 gold medal \
+i dont take anything seriously\
 
 favorite music:\
 \
